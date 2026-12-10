@@ -1,0 +1,51 @@
+{
+  "repoUrl": "https://github.com/VictorM21/v-day",
+  "exportedAt": "2026-12-10T15:46:36Z",
+  "listParams": {
+    "includeArchived": true,
+    "limit": 200,
+    "offset": 0,
+    "hasMore": false,
+    "totalMatched": 1
+  },
+  "agents_found": 1,
+  "transcripts_exported": 0,
+  "agents": [
+    {
+      "bcId": "bc-9bcb7dbb-b9e2-5e35-9e0f-27c2991747cf",
+      "name": "Export v-day agents",
+      "branchName": null,
+      "repoUrl": "https://github.com/VictorM21/v-day",
+      "status": "RUNNING",
+      "setupStatus": null,
+      "source": "internal",
+      "visibility": "user",
+      "originalModelName": null,
+      "owningUser": 326286504,
+      "owningServiceAccount": null,
+      "isArchived": false,
+      "isKilled": false,
+      "createdAtMs": 1796917563958,
+      "updatedAtMs": 1796917576649,
+      "lastMessageActivityAtMs": 1796917564011,
+      "privateWorkerId": null,
+      "usePrivateWorker": false,
+      "sourceDetails": null,
+      "url": "https://cursor.com/agents/bc-9bcb7dbb-b9e2-5e35-9e0f-27c2991747cf",
+      "transcript": null,
+      "transcriptError": "batch-fetch-details: not found or not accessible (self/current run)"
+    }
+  ],
+  "errors": [
+    {
+      "bcId": "bc-9bcb7dbb-b9e2-5e35-9e0f-27c2991747cf",
+      "operation": "batch-fetch-details",
+      "includeTranscripts": true,
+      "message": "1 requested agent(s) were not available (not found or not accessible): bc-9bcb7dbb-b9e2-5e35-9e0f-27c2991747cf",
+      "runDirectories": [
+        "/tmp/cursor/cloud-agent-transcripts/2026-12-10T15-46-26Z-0b64",
+        "/tmp/cursor/cloud-agent-transcripts/2026-12-10T15-46-36Z-9749"
+      ]
+    }
+  ]
+}
